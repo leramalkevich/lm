@@ -1,0 +1,484 @@
+@media screen and (max-width: 3000px) {
+  .main {
+    background-position: center calc(0% - 900px);
+  }
+}
+
+@media screen and (max-width: 2560px) {
+  .main {
+    background-position: center calc(0% - 780px);
+  }
+}
+
+@media screen and (max-width: 2420px) {
+  .main {
+    background-position: center calc(0% - 680px);
+  }
+}
+
+@media screen and (max-width: 2300px) {
+  .main {
+    background-position: center calc(0% - 600px);
+  }
+}
+
+@media screen and (max-width: 2180px) {
+  .main {
+    background-position: center calc(0% - 530px);
+  }
+}
+
+@media screen and (max-width: 2050px) {
+  .main {
+    background-position: center calc(0% - 470px);
+  }
+}
+
+@media screen and (max-width: 1930px) {
+  .main {
+    background-position: center calc(0% - 400px);
+  }
+}
+
+@media screen and (max-width: 1830px) {
+  .main {
+    background-position: center calc(0% - 340px);
+  }
+}
+
+@media screen and (max-width: 1730px) {
+  .main {
+    background-position: center calc(0% - 280px);
+  }
+}
+
+@media screen and (max-width: 1580px) {
+  .main {
+    background-position: center calc(0% - 220px);
+  }
+}
+
+@media screen and (max-width: 1440px) {
+  .main {
+    background-position: center calc(0% - 180px);
+
+    .portfolio {
+      //margin-top: 0;
+    }
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .main {
+    background-position: center calc(0% - 100px);
+
+  }
+}
+
+@media screen and (max-width: 1220px) {
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .main {
+    background-position: center calc(0% - 50px);
+
+    .portfolio {
+      .container {
+        .portfolio-items {
+          .portfolio-item {
+            max-width: 530px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1130px) {
+  .main {
+    background-position: center calc(0% - 0px);
+
+    .portfolio {
+      .container {
+        .portfolio-items {
+          .portfolio-item {
+            max-width: 500px;
+            height: 320px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1060px) {
+  body {
+    font-size: 16px;
+  }
+  h2 {
+    font-size: 25px;
+  }
+  .main {
+    .header {
+      padding: 15px 0;
+      .container {
+        .logo {
+          width: 60px;
+        }
+
+        .navigation {
+          ul {
+            li {
+              margin-right: 30px;
+
+              .navigation-link {
+                font-size: 14px;
+              }
+            }
+          }
+        }
+
+        .contacts {
+          &.header-contacts {
+            ul {
+              li {
+                width: 25px;
+                height: 25px;
+                margin-right: 10px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .about-me {
+      .container {
+        .about-me__title {
+          font-size: 30px;
+        }
+
+        .about-me__name {
+          font-size: 30px;
+        }
+      }
+    }
+
+    .portfolio {
+      .container {
+        .portfolio-subtitle {
+          width: 20%;
+        }
+
+        .portfolio-items {
+          .portfolio-item {
+            max-width: 450px;
+            height: 270px;
+
+            .portfolio-item__hidden {
+              padding: 20px;
+
+              .portfolio-item__name {
+                font-size: 18px;
+              }
+
+              .portfolio-item__description {
+                font-size: 14px;
+                margin-bottom: 10px;
+              }
+
+              .portfolio-item__link {
+                font-size: 16px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .contacts {
+      .container {
+        .contact-items {
+          background-size: contain;
+          background-position: calc(0% + 40px);
+
+          ul {
+            padding: 20px 60px;
+
+            .contact-items__title {
+              font-size: 20px;
+              margin-bottom: 10px;
+            }
+
+            li {
+              margin-bottom: 10px;
+
+            }
+          }
+        }
+      }
+    }
+  }
+  .footer {
+    padding: 20px 0;
+
+    .container {
+      .logo {
+        width: 50px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .main {
+    .portfolio {
+      margin-top: 0;
+      padding-top: 50px;
+      .container {
+        .portfolio-items {
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .main {
+    .contacts {
+      .container {
+        .contact-items {
+          background-position: left;
+          ul {
+            padding: 20px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .main {
+    .about-me {
+      padding: 20px 0;
+    }
+    .portfolio {
+      .container {
+        //margin-top: 20px;
+        h2 {
+          margin-bottom: 30px;
+        }
+        .portfolio-subtitle {
+          width: 30%;
+        }
+      }
+    }
+    .contacts {
+      padding-top: 0;
+      .container {
+        h2 {
+          margin-bottom: 30px;
+        }
+        .contact-items {
+          background-image: none;
+          justify-content: center;
+          ul {
+            padding: 0;
+            .contact-items__title {
+              text-align: left;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 730px) {
+  .main {
+    .about-me {
+      .container {
+        .about-me__title {
+          margin-bottom: 20px;
+          font-size: 28px;
+        }
+      }
+    }
+  }
+}
+@media screen and (max-width: 680px) {
+  body {
+    font-size: 15px;
+  }
+  .main {
+    .about-me {
+      .container {
+        .about-me__title {
+          font-size: 23px;
+          max-width: 550px;
+          margin: 10px auto;
+        }
+        .about-me__name {
+          font-size: 25px;
+          margin-bottom: 10px;
+        }
+        .about-me__description {
+          margin-top: 0;
+          margin-bottom: 0;
+          max-width: 400px;
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 615px) {
+  .main {
+    .header {
+      padding: 0;
+      .container {
+        .logo {
+          width: 50px;
+        }
+
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 550px) {
+  h2 {
+    font-size: 18px;
+  }
+
+  .main {
+    .header {
+      .container {
+        .navigation {
+          ul {
+            li {
+              margin-right: 10px;
+              .navigation-link {
+                font-size: 11px;
+              }
+            }
+          }
+        }
+      }
+    }
+    .about-me {
+      .container {
+        .about-me__title, .about-me__name {
+          font-size: 18px;
+        }
+        .about-me__description {
+          font-size: 12px;
+        }
+      }
+    }
+    .portfolio {
+      .container {
+        .portfolio-subtitle {
+          font-size: 16px;
+        }
+        .portfolio-items {
+          .portfolio-item {
+            .portfolio-item__hidden {
+              .portfolio-item__name {
+                font-size: 16px;
+                margin-bottom: 10px;
+              }
+              .portfolio-item__description {
+                font-size: 13px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .container {
+    padding-left: 10px;
+    padding-top: 10px;
+  }
+  .main {
+    &::before {
+      background: linear-gradient(177.86deg, #000000 -44.81%, rgba(0, 0, 0, 0.0001) 56.48%);
+    }
+    .header {
+      .container {
+        padding-top: 0;
+        .logo {
+          width: 40px;
+        }
+      }
+    }
+    .about-me {
+      padding-top: 0;
+      .container {
+        padding-top: 0;
+      }
+    }
+    .portfolio {
+      padding-top: 20px;
+      .container {
+        h2 {
+          margin-bottom: 20px;
+        }
+        .portfolio-subtitle {
+          width: 50%;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .main {
+    background-size: 130%;
+    .header {
+      .container {
+        .navigation {
+          display: none;
+        }
+      }
+    }
+    .portfolio {
+      .container {
+        .portfolio-items {
+          .portfolio-item {
+            height: 220px;
+            .portfolio-item__hidden {
+              padding: 10px;
+              .portfolio-item__name {
+                margin-bottom: 0;
+              }
+              .portfolio-item__description {
+                font-size: 12px;
+                margin-bottom: 0;
+              }
+              .portfolio-item__link {
+                font-size: 13px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .main {
+    background-size: 160%;
+  }
+}
